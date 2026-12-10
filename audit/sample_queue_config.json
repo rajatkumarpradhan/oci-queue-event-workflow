@@ -1,0 +1,9 @@
+{
+  "_comment": "SIMULATED sample queue consumer document, hand-written to demo the auditor. Not an exported OCI object.",
+  "queue": {"visibility_seconds": 30, "retention_seconds": 3600, "dlq": true, "dlq_delivery_count": 5},
+  "consumer": {"function_timeout_seconds": 25, "batch_size": 10},
+  "messages": [
+    {"id": "m-1", "bytes": 512, "idempotency_key": "order-1001"},
+    {"id": "m-2", "bytes": 1024, "idempotency_key": "order-1002"}
+  ]
+}
