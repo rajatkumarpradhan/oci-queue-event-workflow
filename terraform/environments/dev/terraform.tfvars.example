@@ -1,0 +1,8 @@
+# Copy to terraform.tfvars and fill with your own tenancy values.
+# Nothing here is real; terraform.tfvars is gitignored on purpose.
+tenancy_ocid     = "ocid1.tenancy.oc1..exampleplaceholder"
+region           = "ap-mumbai-1"
+compartment_ocid = "ocid1.compartment.oc1..exampleplaceholder"
+subnet_id        = "ocid1.subnet.oc1.ap-mumbai-1.exampleplaceholder"
+function_image   = "ap-mumbai-1.ocir.io/example/queue-worker:latest"
+alarm_email      = "ops@example.com"
